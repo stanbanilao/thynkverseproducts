@@ -81,7 +81,7 @@ img{max-width:100%}
 
 .product-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:18px}
 .product-card{grid-column:span 4;min-height:410px;border:1px solid var(--line);border-radius:26px;padding:28px;position:relative;overflow:hidden;text-decoration:none;background:linear-gradient(145deg,rgba(255,255,255,.038),rgba(255,255,255,.012));transition:transform .42s var(--ease),border-color .32s,box-shadow .32s}
-#thynkhr{scroll-margin-top:96px}
+#ichat-inbox{scroll-margin-top:96px}
 .product-card.featured{grid-column:span 6;min-height:480px;background:radial-gradient(circle at 80% 16%,rgba(255,107,53,.1),transparent 33%),linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.012))}
 .product-card:hover{transform:translateY(-7px);border-color:rgba(255,138,91,.3);box-shadow:0 28px 72px rgba(0,0,0,.22)}
 .product-card::after{content:"";position:absolute;width:35%;height:150%;left:-55%;top:-20%;transform:rotate(15deg);background:linear-gradient(90deg,transparent,rgba(255,138,91,.09),transparent);transition:left .9s var(--ease)}
