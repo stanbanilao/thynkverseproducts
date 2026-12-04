@@ -149,3 +149,12 @@ footer{border-top:1px solid var(--line);padding:54px 0 28px;margin-top:60px;back
 @media(max-width:720px){
   .container,.nav{width:min(100% - 32px,var(--max))}.nav-links{display:none;position:absolute;left:16px;right:16px;top:68px;padding:16px;border:1px solid var(--line);border-radius:18px;background:rgba(15,21,29,.97);backdrop-filter:blur(20px);flex-direction:column;align-items:stretch}.nav-links.open{display:flex}.nav-links>a{padding:9px}.menu-button{display:block}.brand small{display:none}.hero{min-height:auto;padding-bottom:70px}.hero h1{font-size:clamp(51px,15vw,78px)}.hero-copy>p:not(.eyebrow){font-size:15px}.product-orbit{height:330px;transform:scale(.88)}.section{padding:82px 0}.section-heading h2{font-size:42px}.product-card,.product-card.featured{min-height:420px;padding:23px}.product-card h3,.product-card.featured h3{margin-top:55px}.product-visual{opacity:.4;right:-88px}.product-hero h1{font-size:clamp(66px,20vw,94px)}.app-frame{min-height:360px}.app-window{min-height:330px;grid-template-columns:65px 1fr}.app-sidebar{padding:16px 10px}.app-content{padding:19px}.data-grid{grid-template-columns:1fr}.data-card:nth-child(n+3){display:none}.feature-grid,.requirements{grid-template-columns:1fr}.release-card,.support-panel{padding:27px}.footer-grid{grid-template-columns:1fr}.footer-grid>div:first-child{grid-column:auto}.footer-bottom{flex-direction:column}.orbit-node{min-width:104px;font-size:8px}.orbit-node strong{font-size:10px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.orbit-core::before,.orbit-core::after,.orbit-node{animation:none}.reveal{opacity:1;transform:none}.product-card,.btn{transition:none}}
+
+/* Uploaded Thynkverse/iThynk master logos. Only the Products and Downloads pages use these classes. */
+.brand-logo{display:block;width:187px;height:68px;object-fit:cover;object-position:center;flex:none;border-radius:8px}
+.brand-context{white-space:nowrap}
+.product-logo-tile{width:122px;height:60px;display:block;border-radius:9px;overflow:hidden;flex:none}
+.product-logo-tile img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.footer-logo{display:block;width:205px;height:76px;object-fit:cover;object-position:center;border-radius:8px;margin:-10px 0 5px}
+#ithynk-nu{scroll-margin-top:110px}
+@media(max-width:720px){.brand-logo{width:167px;height:62px}.product-logo-tile{width:112px;height:55px}.footer-logo{width:190px;height:70px}}
